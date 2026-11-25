@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>convert.this</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f6f5fb; --fg:#1b1830; --muted:#6b6884; --accent:#4b3bf5; --card:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121022; --fg:#efedf9; --muted:#a19dbb; --card:#1d1a33; } }
+  body { margin:0; font:16px/1.5 -apple-system, system-ui, sans-serif; background:var(--bg); color:var(--fg); }
+  main { max-width:640px; margin:0 auto; padding:64px 20px; text-align:center; }
+  img.icon { width:128px; height:128px; }
+  h1 { font-size:40px; margin:8px 0 4px; letter-spacing:-0.5px; }
+  p { color:var(--muted); }
+  a.button { display:inline-block; margin-top:20px; padding:12px 24px; border-radius:999px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; }
+  #version { font-size:14px; margin-top:10px; }
+</style></head>
+<body><main>
+  <img class="icon" src="icon.png" alt="">
+  <h1>convert.this</h1>
+  <p>Drag any file, press a key, drop it on an option. A menu-bar converter for macOS 14 and later.</p>
+  <a class="button" id="download" href="#">Download</a>
+  <div id="version"><p>Loading latest version…</p></div>
+</main>
+<script>
+// Read the newest stable item from the update feed and link its download.
+fetch('appcast.xml', {cache:'no-store'}).then(r => r.text()).then(t => {
+  const doc = new DOMParser().parseFromString(t, 'application/xml');
+  const items = [...doc.querySelectorAll('item')].filter(i => !i.getElementsByTagNameNS('*','channel').length);
+  const v = document.getElementById('version');
+  if (!items.length) { v.innerHTML = '<p>No release published yet.</p>'; return; }
+  const item = items[0], enc = item.querySelector('enclosure');
+  const ver = item.getElementsByTagNameNS('*','shortVersionString')[0]?.textContent || '';
+  document.getElementById('download').href = enc.getAttribute('url');
+  v.innerHTML = '<p>Version ' + ver + '</p>';
+});
+</script>
+</body></html>
