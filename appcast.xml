@@ -3,6 +3,34 @@
     <channel>
         <title>convert.this</title>
         <item>
+            <title>1.3.0-beta.1</title>
+            <pubDate>Sat, 28 Nov 2026 11:48:51 -0500</pubDate>
+            <link>https://mattdutiel.github.io/convert.this-releases/</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.3.0-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>convert.this 1.3.0 beta 1 — Smarter functions</h2>
+<ul>
+  <li><b>Cut Out</b> (Tools, images) removes the background and saves a transparent PNG.</li>
+  <li><b>Text</b> (Convert, images) reads the text in a picture, saves it as a .txt file and copies it. PDF → Text, Word and Rich Text now read scanned pages too.</li>
+  <li><b>Searchable</b> (Tools, PDF) adds a hidden text layer to scanned pages so you can search, select and copy.</li>
+  <li><b>Protect</b> and <b>Unlock</b> (Tools, PDF) add or remove a password. Both save a copy.</li>
+  <li><b>Transcribe</b> and <b>Subtitles</b> (Tools, video and audio) turn speech into a .txt transcript or .srt subtitles, on-device. Needs macOS 26 or later. The first run may download the speech model.</li>
+  <li><b>Rename…</b> (Actions) renames a batch of files with a pattern: name, number, date, folder, and find and replace, with a live preview. A new <i>Rename files</i> preset puts a pattern on a wheel or in a chain.</li>
+</ul>
+<p>Every new function also works in custom wheels, presets and chains. This is a beta. Please report anything that looks or works wrong.</p>
+]]></description>
+            <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this-1.3.0-beta.1.zip" length="4349840" type="application/octet-stream" sparkle:edSignature="RvnlOru/wFMTfch5WELD7DOGLk4Zk4sayoLY2Ch81EekoClTV5hXA/zCAXrUT3+uKeRW0Po9qlWKqFm20RcBBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this10-9.delta" sparkle:deltaFrom="9" length="359794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HSY25dJfggEKhGy6uEQUlwEYWGBAyNXSMndcoxwTAp6gfbYRk0LFV63XvcT9uhz2B6DvOyWYu48aYSIcoCwvDQ=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this10-8.delta" sparkle:deltaFrom="8" length="359434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ekTJrYzkqA5M/iQq7fbcuS0LCbYD6sKkQrUT2666ILj1lhkHhXJErJUCqiyEjYo038kNyNCRXb7o5TRN2kbmCw=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this10-7.delta" sparkle:deltaFrom="7" length="369158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ePBF2OgQqMKTZQD23yOYbJIGMJHXgPIqXxjqjnmEJzQAtXmUbJycaML6cxwz1xIZifpZZwgFkJqGiogpfKNLDA=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this10-6.delta" sparkle:deltaFrom="6" length="569670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LJPVbTiuGbLNIZXjVcP/VOLjaKfY3Nd7w5NJAxe9DMJZeKCgc2lqPykxE7T1JGaHilAUllSEKdmvih+YRucqBg=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this10-5.delta" sparkle:deltaFrom="5" length="696534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y3HLAiYD4HTFmVD1VqMfhIdhW86KQQvmf9pE0BPTZDBi5jZmK7l8a96sNhY29wRSS3dkJB7j/+GAGSjZ+NzuDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Sat, 28 Nov 2026 10:31:57 -0500</pubDate>
             <link>https://mattdutiel.github.io/convert.this-releases/</link>
