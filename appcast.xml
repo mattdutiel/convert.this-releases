@@ -3,6 +3,32 @@
     <channel>
         <title>convert.this</title>
         <item>
+            <title>1.2.0-beta.2</title>
+            <pubDate>Sat, 28 Nov 2026 09:59:35 -0500</pubDate>
+            <link>https://mattdutiel.github.io/convert.this-releases/</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.2.0-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>convert.this 1.2.0 beta 2: presets, chains and sharing</h2>
+<ul>
+  <li><b>Presets.</b> Save a function with your own settings, like JPEG at 70%, Fit 1200 px, 720p MP4, a GIF at 12 fps, M4A at 128 kbps mono, or copy to a folder. Settings → Presets → New Preset.</li>
+  <li><b>Chains.</b> One petal runs several steps in order, like Fit 1920 → No Metadata → To Desktop. Only the final result is saved. Settings → Chains → New Chain.</li>
+  <li><b>Share wheels.</b> Export a wheel with the share button next to it. The file includes its presets and chains. Teammates double-click it to add it.</li>
+  <li>Add presets and chains to any custom wheel from the function library.</li>
+</ul>
+<p>This is a beta. Please report anything that looks or works wrong.</p>
+]]></description>
+            <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this-1.2.0-beta.2.zip" length="4217577" type="application/octet-stream" sparkle:edSignature="uaMCiAM2P8NVe3arofEaMGJ+W+xnaYyWedjkj+PPfDt5F2kHt+AsWQ84YWoxE6M21dZWUXt/5m9TFeRdgUvkCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this7-6.delta" sparkle:deltaFrom="6" length="437094" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SjBExSQnE2o7w/7ULrK7Ma2oZXHBGbUL4NYPEDT673pUVUxbNmEm8RByPMA8cA/sm3bT9/XfTkbP/IaXDgCPDQ=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this7-5.delta" sparkle:deltaFrom="5" length="576642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oN+EApPsGw6sHJ7DqjzoG60NUiJAbvXwiD122LpkJYfg9OIDoCk1yp3R06OS6w32n/t9yEPY4U5kTrv5XYv/Bw=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this7-4.delta" sparkle:deltaFrom="4" length="1872622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="h/ke23w+2Bw0+7XL1TUlu10lSn5JClfmAU9z8vwcIzXevo2ow/RWrbdTStTQloTCCfet6VJeCUYIGCBOPB86BA=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this7-3.delta" sparkle:deltaFrom="3" length="1873666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="s4BdE7TAz/KYCuJckuONMWB3xH7GdZpTcDdCosY+caiXgGJVsoyKBe2ljM+dKCLJLgocKjUQfiAkyenoIClEBg=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this7-2.delta" sparkle:deltaFrom="2" length="1873586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="omwbU6Z6WD6BeCkbCNbIcR9MwZr7n4PmuqyBCcgx6JZyp0stnxxtSx5T9HtMv4ekhvpeT3WejiwwhiFjJNhUBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.0-beta.1</title>
             <pubDate>Sat, 28 Nov 2026 09:39:35 -0500</pubDate>
             <link>https://mattdutiel.github.io/convert.this-releases/</link>
