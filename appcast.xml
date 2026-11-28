@@ -3,6 +3,31 @@
     <channel>
         <title>convert.this</title>
         <item>
+            <title>1.2.0-beta.1</title>
+            <pubDate>Sat, 28 Nov 2026 09:39:35 -0500</pubDate>
+            <link>https://mattdutiel.github.io/convert.this-releases/</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.2.0-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>convert.this 1.2.0 beta 1 — Custom wheels</h2>
+<ul>
+  <li><b>Build your own wheel.</b> Go to Settings → Custom Wheels → New Wheel. Give it a name, icon, color and key, then pick up to 12 functions from any wheel: conversions, tools, editors and actions.</li>
+  <li><b>It adapts to the file.</b> When you drag a file, your wheel shows only the functions that fit it, in your order, up to 8 at a time.</li>
+  <li>The live preview shows your wheel as you build it. Drag to reorder functions.</li>
+  <li>Custom wheels appear as chips under every wheel and in the menu-bar menu.</li>
+</ul>
+<p>This is a beta. Please report anything that looks or works wrong.</p>
+]]></description>
+            <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this-1.2.0-beta.1.zip" length="3966856" type="application/octet-stream" sparkle:edSignature="UywcG5gKnG4XO+aM1VBHBN9DLHF945oweri0rqpmzA3q/RKbij6YGaWIm3kEzvKqk4ot/ZqIeBIg3mjTfD/zCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this6-5.delta" sparkle:deltaFrom="5" length="331254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Dznds2nf6dXkMaz8DQxfy9dObB6p+CwXlKwuYcVfOC9uutmXuFfsm2H3/w8d6m73LAKEzjYOBLHILMHHUNZMDA=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this6-4.delta" sparkle:deltaFrom="4" length="1628822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UWMyjXKkTnqWrEWoBtQjVQLkllqcovjJsvy7mtlxsi5okdOO9EySP/7pR4ztdJYMNrOLUZOmcibtb5bewFyAAg=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this6-3.delta" sparkle:deltaFrom="3" length="1629354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0YkT+2RYaSBwK6fNkOU2Hi7N7YG8V9ASDv3MtYEIFMPttDCH7IPX8yBgrshCqFCJIPEw2yhNLAJKsyqfnZ+QDQ=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this6-2.delta" sparkle:deltaFrom="2" length="1630218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/9VsSmtlGpwoPQ8UxO2mTzLtNkre1IZiZoiUtuuLk8ADegXxouOuTnEM9TJayiS/66vwWRThVsDDnZSxc8hqCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Sat, 28 Nov 2026 09:16:05 -0500</pubDate>
             <link>https://mattdutiel.github.io/convert.this-releases/</link>
