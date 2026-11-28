@@ -3,6 +3,34 @@
     <channel>
         <title>convert.this</title>
         <item>
+            <title>1.3.0-beta.2</title>
+            <pubDate>Sat, 28 Nov 2026 12:34:05 -0500</pubDate>
+            <link>https://mattdutiel.github.io/convert.this-releases/</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.3.0-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>convert.this 1.3.0 beta 2 — Beyond dragging</h2>
+<ul>
+  <li><b>Finder shortcut.</b> Select files in Finder and press ⌃⌥ Space to open a wheel on them, no dragging needed. Change the key or the wheel in Settings → Finder selection. Right-click files → Quick Actions → <i>Open in convert.this</i> works too. The first time, macOS asks to let convert.this read the Finder selection.</li>
+  <li><b>Shortcuts.</b> New actions: <i>Run convert.this Function</i> (any function, preset or chain) and <i>Open convert.this Wheel</i>. Turn on “Use as Quick Action” to put a shortcut in Finder's right-click menu.</li>
+  <li><b>Watch folders.</b> New files in a folder run through a function, preset or chain automatically. Set them up in Settings → Watch folders.</li>
+  <li><b>Recent and Undo.</b> The menu bar's Recent menu lists your last jobs. Show them in Finder, or Undo: new files go to the Trash and moved or renamed files go back.</li>
+  <li><b>Before and after.</b> Converts and compresses show the old and new size. For images, Compare opens a side-by-side view with a slider to check quality.</li>
+  <li><b>Sync.</b> Turn on Settings → Sync to keep custom wheels, presets and chains the same on all your Macs through iCloud Drive.</li>
+</ul>
+<p>This is a beta. Please report anything that looks or works wrong.</p>
+]]></description>
+            <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this-1.3.0-beta.2.zip" length="4589850" type="application/octet-stream" sparkle:edSignature="Vbsrymtw37Oc9GMOfkhCSEhXT3+aSTvHsIWLNBOAHxZm8eODZiZJbq6szcu17jdUz4ABUvP5/6yVkhM7iVfhBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this11-10.delta" sparkle:deltaFrom="10" length="557582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="849SUJNy365HyDvIU99OvWhilN3FRok/rIiUXI02/sTvIqkqhMHcvOimC5Bog/WQo+8kRkZ64N2rWgfuddLXAw=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this11-9.delta" sparkle:deltaFrom="9" length="675022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FSRTRQlHp6bLNmcL4xOzYTNUxr53JU8QZqjeJakWzDf1U1pqg164N05jixSGuVQqcf5rnPI4C1OKfRxbLJ3LAA=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this11-8.delta" sparkle:deltaFrom="8" length="674962" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="okMkTscd87pXXg/C/0WWTE0HIftgk3vLvrhqgHrhuSvYcDGhN2VZD64MS2MzIbWWHQsGDUlK8PzHn4dpEAC4DQ=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this11-7.delta" sparkle:deltaFrom="7" length="680642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AobCUM3WYIyLy1l96fifXeuo7JTWmkYRTOHr21WLVOiwb4o72ndm44irK6OMx0MSWGFA2Jv1aJyx+4wCj5k0BQ=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this11-6.delta" sparkle:deltaFrom="6" length="820034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zT2Rvdyp+Wmbqk96Cx1Dcqp+PoZevFQCZawBJHMWS1W8+dTktA/gjqWwhDgFRIVBGVM3Dm5/XWOTOZhGU3/pBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.3.0-beta.1</title>
             <pubDate>Sat, 28 Nov 2026 11:48:51 -0500</pubDate>
             <link>https://mattdutiel.github.io/convert.this-releases/</link>
