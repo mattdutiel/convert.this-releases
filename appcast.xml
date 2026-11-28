@@ -3,6 +3,29 @@
     <channel>
         <title>convert.this</title>
         <item>
+            <title>1.2.0-beta.3</title>
+            <pubDate>Sat, 28 Nov 2026 10:23:59 -0500</pubDate>
+            <link>https://mattdutiel.github.io/convert.this-releases/</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.2.0-beta.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>convert.this 1.2.0 beta 3</h2>
+<ul>
+  <li>Fixed: when creating a new preset, the Function menu was greyed out and only showed "Convert image". All eight functions are now available.</li>
+  <li>The same fix applies to new chains and new wheels.</li>
+</ul>
+]]></description>
+            <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this-1.2.0-beta.3.zip" length="4216951" type="application/octet-stream" sparkle:edSignature="XzMGZy6kNCd4fr457HzfAy7dFUpVVkptSewT7NZZpm74ZORdnNbREbGim+FDXc/qd+xuIVwA8AMb3f3LldB2DQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this8-7.delta" sparkle:deltaFrom="7" length="108406" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YYMc6VQp36WIbUtsCNHS12A5FBGE8ZwP2FWf/U6pGQZzFax21maNbcCmkJ9ZSZL2Mio5JWAFXMBLTHGX9YrzCw=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this8-6.delta" sparkle:deltaFrom="6" length="439834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5cVIvWfuIBKJSQiy8KOSKXlrQIcTyhuvorC0usjhFlqL2djR4FJ0268ZZSq27am06AUc152jEzPlDUlzkDCMDw=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this8-5.delta" sparkle:deltaFrom="5" length="573998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="x3lSgswPLBVwnkOyUrTs3W+ZL6J8FGh3AlMWfWTFkJPqMqSxD80K7XrYHAOCVEttlAVtzc2Qh/B6twkaUbEOBA=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this8-4.delta" sparkle:deltaFrom="4" length="1871606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zkC6ebdjfHRYtqujItSZLJvKlPEs7rbCCrLkmVU6EPR0NLF3Vf5IWpDM1VmgdKDjIePJI+cLvh2Mk6ERVbWsCw=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this8-3.delta" sparkle:deltaFrom="3" length="1871818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aLw+tqVEi1ovaFnI8ODuw8vkcSwP3YLm+pa0I+GK+8ZRa1IO+QxdbegZ9o3G6S9pn6MyqH1rd0OyrHAoybkzBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.0-beta.2</title>
             <pubDate>Sat, 28 Nov 2026 09:59:35 -0500</pubDate>
             <link>https://mattdutiel.github.io/convert.this-releases/</link>
@@ -71,26 +94,6 @@
                 <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this5-4.delta" sparkle:deltaFrom="4" length="1373674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="U8HQSkdMbcE25RPwKKsG9lztFHLi4MF2Cdct/iqwvOZ3x3nbYLfmcXRN8kqUeacr5HIFTw0tVIZU3nSS2zQ2BA=="/>
                 <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this5-3.delta" sparkle:deltaFrom="3" length="1374274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AqWSj+wfS7Sn96HGi+r22AdkyDGYMgpr7qnw0QqGZXXt+jINge55Q9F8Voi4mMJueVrDm9wBKP/MYrH15aJ+DA=="/>
                 <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this5-2.delta" sparkle:deltaFrom="2" length="1374030" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0LvamG5tsip8ITRiDCI43m9fx7gHhWITrLoAKfhMcxLvUsdDZcl9GG8nTgHtkJpDwXRWR4aIpLcFcxNzRWXbAg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.0-beta.1</title>
-            <pubDate>Sat, 28 Nov 2026 09:01:47 -0500</pubDate>
-            <link>https://mattdutiel.github.io/convert.this-releases/</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.1.0-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>convert.this 1.1.0 beta 1</h2>
-<ul>
-  <li>Beta channel test. You're seeing this because <b>Get beta updates</b> is on in Settings.</li>
-  <li>No other changes from 1.0.1.</li>
-</ul>
-]]></description>
-            <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this-1.1.0-beta.1.zip" length="2829533" type="application/octet-stream" sparkle:edSignature="v5/h+jnakNliu3QfliIU0LsebShTo+eJBM8l+U6t3lE45i0jUO1vHWgrONqdZ81E+iK0js6y1V0IkMjpo0xHBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this4-3.delta" sparkle:deltaFrom="3" length="11662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="egQPQPn86OtJ9iW6XlEi17N4oTC5uosJCWBCLAOecNtIaKBMZbQSZXkDw6Cg7Kr/Z/RJF7pmwgzyWOI6aEZPDg=="/>
-                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this4-2.delta" sparkle:deltaFrom="2" length="11690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3Fasd5EUx7eb1wd3NPI1w8ZtpGfY0q2AOpWujKFekBOl/JIlxhbJcFehyMW5BBk4lbysd6HrvCgvMTUcx6BSBw=="/>
             </sparkle:deltas>
         </item>
         <item>
