@@ -3,6 +3,26 @@
     <channel>
         <title>convert.this</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Sat, 28 Nov 2026 09:16:05 -0500</pubDate>
+            <link>https://mattdutiel.github.io/convert.this-releases/</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>convert.this 1.1.0</h2>
+<ul>
+  <li><b>New app icon.</b> It's a Liquid Glass icon built for macOS 26, with three glass petals in the wheel colors around the convert loop. It adapts to light, dark and tinted modes.</li>
+  <li>If you're on the 1.1.0 beta, this is the finished version.</li>
+</ul>
+]]></description>
+            <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this-1.1.0.zip" length="3827219" type="application/octet-stream" sparkle:edSignature="68jkyfMANWP88tcd9gxHaeRoFB4KCYBilSEc/3apLdRi4ib6sSC4B7CFnl95K52S42dFD8moO6mx2sPqXkKgDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this5-4.delta" sparkle:deltaFrom="4" length="1373674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="U8HQSkdMbcE25RPwKKsG9lztFHLi4MF2Cdct/iqwvOZ3x3nbYLfmcXRN8kqUeacr5HIFTw0tVIZU3nSS2zQ2BA=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this5-3.delta" sparkle:deltaFrom="3" length="1374274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AqWSj+wfS7Sn96HGi+r22AdkyDGYMgpr7qnw0QqGZXXt+jINge55Q9F8Voi4mMJueVrDm9wBKP/MYrH15aJ+DA=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this5-2.delta" sparkle:deltaFrom="2" length="1374030" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0LvamG5tsip8ITRiDCI43m9fx7gHhWITrLoAKfhMcxLvUsdDZcl9GG8nTgHtkJpDwXRWR4aIpLcFcxNzRWXbAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.0-beta.1</title>
             <pubDate>Sat, 28 Nov 2026 09:01:47 -0500</pubDate>
             <link>https://mattdutiel.github.io/convert.this-releases/</link>
