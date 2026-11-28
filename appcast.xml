@@ -2,5 +2,14 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>convert.this</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Sat, 28 Nov 2026 08:53:26 -0500</pubDate>
+            <link>https://mattdutiel.github.io/convert.this-releases/</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this-1.0.0.zip" length="2829537" type="application/octet-stream" sparkle:edSignature="IIyIA/4o1sM4j96ugZsTK2a/jcavD9aQBlYi4VrMJY42o+6pxkrF0AfwZUFFxJ3334uH4PFVewYj5UTptwpBCA=="/>
+        </item>
     </channel>
 </rss>
