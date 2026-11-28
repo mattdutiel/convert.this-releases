@@ -3,6 +3,26 @@
     <channel>
         <title>convert.this</title>
         <item>
+            <title>1.1.0-beta.1</title>
+            <pubDate>Sat, 28 Nov 2026 09:01:47 -0500</pubDate>
+            <link>https://mattdutiel.github.io/convert.this-releases/</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.1.0-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>convert.this 1.1.0 beta 1</h2>
+<ul>
+  <li>Beta channel test. You're seeing this because <b>Get beta updates</b> is on in Settings.</li>
+  <li>No other changes from 1.0.1.</li>
+</ul>
+]]></description>
+            <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this-1.1.0-beta.1.zip" length="2829533" type="application/octet-stream" sparkle:edSignature="v5/h+jnakNliu3QfliIU0LsebShTo+eJBM8l+U6t3lE45i0jUO1vHWgrONqdZ81E+iK0js6y1V0IkMjpo0xHBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this4-3.delta" sparkle:deltaFrom="3" length="11662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="egQPQPn86OtJ9iW6XlEi17N4oTC5uosJCWBCLAOecNtIaKBMZbQSZXkDw6Cg7Kr/Z/RJF7pmwgzyWOI6aEZPDg=="/>
+                <enclosure url="https://mattdutiel.github.io/convert.this-releases/downloads/convert.this4-2.delta" sparkle:deltaFrom="2" length="11690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3Fasd5EUx7eb1wd3NPI1w8ZtpGfY0q2AOpWujKFekBOl/JIlxhbJcFehyMW5BBk4lbysd6HrvCgvMTUcx6BSBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Sat, 28 Nov 2026 08:57:23 -0500</pubDate>
             <link>https://mattdutiel.github.io/convert.this-releases/</link>
